@@ -15,9 +15,7 @@ import * as THREE from "three";
 import { OrbitControls } from "three/examples/jsm/controls/OrbitControls.js";
 import "./style.css";
 
-// ----------------------------------------------------------------
 // PARÁMETROS
-// ----------------------------------------------------------------
 
 const N = 180;
 const ESPACIADO = 1.6;
@@ -28,9 +26,7 @@ const T_HURACAN = 8000;
 const T_CAIDA = 1800;
 const T_REPOSO = 2500;
 
-// ----------------------------------------------------------------
 // VARIABLES GLOBALES
-// ----------------------------------------------------------------
 
 let scene, camera, renderer, controls;
 
@@ -53,16 +49,12 @@ const COLOR_TORMENTA = new THREE.Color(0x2b3340);
 let recorder = null;
 let trozos = [];
 
-// ----------------------------------------------------------------
 // INICIO
-// ----------------------------------------------------------------
 
 init();
 animationLoop();
 
-// ----------------------------------------------------------------
 // INICIALIZACIÓN
-// ----------------------------------------------------------------
 
 function init() {
 
@@ -121,9 +113,7 @@ function init() {
 
   controls.maxPolarAngle = Math.PI / 2 - 0.05;
 
-  // --------------------------------------------------------------
   // ILUMINACIÓN
-  // --------------------------------------------------------------
 
   hemi = new THREE.HemisphereLight(
     0xffffff,
@@ -164,9 +154,7 @@ function init() {
 
   scene.add(destello);
 
-  // --------------------------------------------------------------
   // SUELO
-  // --------------------------------------------------------------
 
   const suelo = new THREE.Mesh(
     new THREE.CircleGeometry(60, 64),
@@ -191,9 +179,7 @@ function init() {
   window.addEventListener("keydown", onKey);
 }
 
-// ----------------------------------------------------------------
 // CREACIÓN DE BLOQUES
-// ----------------------------------------------------------------
 
 function crearBloques() {
 
@@ -289,9 +275,7 @@ function crearBloques() {
   }
 }
 
-// ----------------------------------------------------------------
 // COREOGRAFÍA DE CADA BLOQUE
-// ----------------------------------------------------------------
 
 function coreografia(b, i) {
   b.tInicio = performance.now() + i * T_ESTRUCTURA;
@@ -331,9 +315,7 @@ function actualizarCiclo(b, tiempo) {
   }
 }
 
-// ----------------------------------------------------------------
 // POSICIONAMIENTO DE LOS BLOQUES
-// ----------------------------------------------------------------
 
 function posicionar(b) {
 
@@ -396,9 +378,7 @@ function posicionar(b) {
   );
 }
 
-// ----------------------------------------------------------------
 // RELÁMPAGOS
-// ----------------------------------------------------------------
 
 function lanzarRayo() {
 
@@ -419,9 +399,7 @@ function lanzarRayo() {
 
 }
 
-// ----------------------------------------------------------------
 // GRABACIÓN DE VÍDEO
-// ----------------------------------------------------------------
 
 function alternarGrabacion() {
 
@@ -507,9 +485,7 @@ function alternarGrabacion() {
   }
 }
 
-// ----------------------------------------------------------------
 // EVENTOS DEL TECLADO
-// ----------------------------------------------------------------
 
 function onKey(e) {
 
@@ -532,9 +508,7 @@ function onKey(e) {
 
 }
 
-// ----------------------------------------------------------------
 // REDIMENSIONAR VENTANA
-// ----------------------------------------------------------------
 
 function onResize() {
 
@@ -550,9 +524,7 @@ function onResize() {
 
 }
 
-// ----------------------------------------------------------------
 // BUCLE PRINCIPAL DE ANIMACIÓN
-// ----------------------------------------------------------------
 
 
 function animationLoop() {
