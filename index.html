@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <title>Huracán de bloques</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    html, body { margin: 0; height: 100%; overflow: hidden; background: #000; font-family: system-ui, sans-serif; }
+    #autor { position: fixed; left: 16px; bottom: 14px; color: #fff; font-size: 18px;
+             text-shadow: 0 1px 4px rgba(0,0,0,.8); pointer-events: none; }
+    #ayuda { position: fixed; right: 16px; bottom: 14px; color: #fff; opacity: .75; font-size: 13px;
+             text-shadow: 0 1px 4px rgba(0,0,0,.8); pointer-events: none; }
+    #rec { display: none; position: fixed; right: 16px; top: 14px; width: 14px; height: 14px;
+           border-radius: 50%; background: #e53935; }
+  </style>
+</head>
+<body>
+  <div id="autor">Huracán de bloques · CARMELO ROMERO PÉREZ</div>
+  <div id="ayuda">r: grabar vídeo · espacio: pausar giro de cámara</div>
+  <div id="rec"></div>
+  <script type="module" src="./script_huracan.js"></script>
+</body>
+</html>
