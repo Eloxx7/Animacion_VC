@@ -7,7 +7,7 @@ Los bloques comienzan colocados en una cuadrícula sobre el suelo, se elevan pro
 
 ## Vídoe demostración
 
-![Ver animación completa](https://drive.google.com/file/d/1suuHSF417f6K5IK7j5JFp0NcNPVVMqSi/view?usp=sharing)
+[Ver animación completa](https://drive.google.com/file/d/1suuHSF417f6K5IK7j5JFp0NcNPVVMqSi/view?usp=sharing)
 
 ## Tecnologías utilizadas
 - **Three.js:** creación y visualización de la escena 3D.
